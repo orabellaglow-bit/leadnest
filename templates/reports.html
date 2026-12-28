@@ -1,0 +1,7 @@
+{% extends 'base.html' %}{% block title %}Reports · LeadNest{% endblock %}{% block crumb %}Reports{% endblock %}{% block content %}
+<div class="page-head"><div><div class="eyebrow">PERFORMANCE</div><h1>Reports</h1><p>Monthly activity for your company (months and days use UTC).</p></div></div>
+<form method="get" class="filters"><input type="month" name="month" value="{{ month }}"><button class="button button-secondary">Show</button></form>
+<div class="stats-grid"><div class="stat-card"><span>Inquiries</span><strong>{{ stats.total }}</strong></div><div class="stat-card"><span>Replied by email</span><strong>{{ stats.replied }}</strong></div><div class="stat-card"><span>Converted</span><strong>{{ stats.converted }}</strong><small>{{ stats.rate }}% of inquiries</small></div><div class="stat-card"><span>Average first reply</span><strong>{{ stats.response }}</strong></div></div>
+<section class="panel"><h2>Inquiries per day</h2>{% if per_day %}{% for day, n in per_day %}<div class="bar-row"><span>{{ day }}</span><div><i style="width:{{ (100*n/peak)|round }}%"></i></div><b>{{ n }}</b></div>{% endfor %}{% else %}<div class="empty-inline">No inquiries in this month.</div>{% endif %}</section>
+<div class="report-grid">{% for title, rows in breakdowns %}<section class="panel"><h2>{{ title }}</h2>{% for label, n in rows %}<div class="bar-row"><span>{{ label|replace('_',' ') }}</span><div><i style="width:{{ (100*n/stats.total)|round }}%"></i></div><b>{{ n }}</b></div>{% else %}<p class="muted">No data.</p>{% endfor %}</section>{% endfor %}</div>
+{% endblock %}

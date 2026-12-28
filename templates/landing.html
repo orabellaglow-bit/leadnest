@@ -1,0 +1,20 @@
+{% extends 'base.html' %}{% block title %}LeadNest · Respond before leads go cold{% endblock %}
+{% block content %}
+<div class="landing-nav"><a class="brand" href="/"><img src="/static/logo.png" class="brand-mark" alt="LeadNest" width="38" height="38" style="object-fit:cover;background:transparent"><span>LeadNest</span></a><div><a class="nav-link" href="/login">Sign in</a><a class="button button-primary" href="/register">Start free 7-day trial</a></div></div>
+<section class="hero">
+  <div class="eyebrow"><span class="dot"></span> CUSTOMER INQUIRY WORKFLOW</div>
+  <h1>Respond faster.<br><span class="gradient-text">Miss fewer opportunities.</span></h1>
+  <p class="hero-copy">One workspace to collect customer inquiries, understand what each person needs, prepare a thoughtful reply, and keep follow-ups from slipping through the cracks.</p>
+  <div class="hero-actions"><a class="button button-primary button-large" href="/register">Start your 7-day free trial <span>→</span></a><a class="text-link" href="#how-it-works">See how it works</a></div>
+  <div class="hero-note">No payment card required for this prototype. You decide whether to continue after the trial.</div>
+  <div class="hero-preview">
+    <div class="preview-top"><div class="window-dots"><i></i><i></i><i></i></div><span>YOUR WORKSPACE / OVERVIEW</span><span class="preview-live">● LIVE WORKFLOW</span></div>
+    <div class="preview-body"><div class="preview-sidebar"><b>LN</b><span class="selected">Overview</span><span>Leads</span><span>Automations</span><span>Settings</span></div><div class="preview-main"><div class="preview-heading">Good morning <span>✦</span><small>Here is what needs your attention.</small></div><div class="preview-stats"><div><small>New inquiries</small><b>08</b></div><div><small>Need a reply</small><b>03</b></div><div><small>Follow-ups due</small><b>05</b></div></div><div class="preview-row"><div><small>NEW INQUIRY</small><b>House cleaning estimate</b><span>Sarah M. · Website form</span></div><em>High priority</em></div><div class="preview-row"><div><small>AI REPLY DRAFT</small><b>Ready for your review</b><span>Review details before sending</span></div><em class="green">Draft ready</em></div></div></div>
+  </div>
+</section>
+<section class="feature-section" id="how-it-works"><div class="section-heading"><div class="eyebrow">HOW IT WORKS</div><h2>From incoming inquiry<br>to clear next action.</h2><p>The first version focuses on one measurable business problem: inquiries that receive late replies or are forgotten.</p></div>
+<div class="feature-grid"><article class="feature-card"><div class="feature-icon">↘</div><h3>Collect inquiries</h3><p>Receive requests through a hosted form or a secure webhook connected to your existing forms and inbox tools.</p></article><article class="feature-card"><div class="feature-icon">✳</div><h3>Understand the request</h3><p>Extract the customer’s intent, urgency, missing details, and suggested next action.</p></article><article class="feature-card"><div class="feature-icon">✉</div><h3>Reply with control</h3><p>Send a safe receipt confirmation when enabled. Review AI-generated replies before sending them.</p></article><article class="feature-card"><div class="feature-icon">◷</div><h3>Track follow-ups</h3><p>Keep every inquiry, status change, reply, and follow-up date in one workspace.</p></article></div>
+</section>
+<section class="bottom-cta"><h2>Try the workflow with your own inquiries.</h2><p>Set up a workspace, configure your business details, and test the flow during a seven-day trial.</p><a class="button button-primary" href="/register">Create your trial workspace →</a></section>
+<footer class="footer"><span>LeadNest · Private beta</span><span>Designed for small service businesses</span></footer>
+{% endblock %}
