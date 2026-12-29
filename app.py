@@ -1185,3 +1185,4 @@ async def health():
 # Reports, team, account, platform admin, notifications and scheduled follow-ups.
 sys.modules.setdefault("app", sys.modules[__name__])
 import features  # noqa: E402,F401
+import groq_patch  # noqa: E402,F401
